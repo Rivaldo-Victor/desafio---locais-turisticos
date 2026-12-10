@@ -16,6 +16,7 @@
 h2{
   color: #E1624F;
   font-size: 16px;
+  text-transform: uppercase;
 }
 
 h1{
@@ -61,5 +62,53 @@ h3{
 
 main img{
   height: 350px;
+  margin: 38px auto;
 }
 
+h4 {
+  font-size: 24px;
+
+  padding-inline: 40px;
+}
+
+#azul{
+  list-style: disc;
+  color: #0C51A7;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+#roxo {
+  list-style: disc;
+  color: #591B98;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+#vermelho{
+  list-style: disc;
+  color: #E5245E;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+#laranja{
+  list-style: disc;
+  color: #E95E10;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+#description{
+  text-align: center;
+}
+
+footer{
+  text-align: center;
+  margin: 65px auto 48px;
+}
+
+footer img{
+  vertical-align: middle;
+  width: 14px;
+}
