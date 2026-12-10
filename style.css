@@ -76,23 +76,22 @@ h4 {
   font-weight: bold;
 }
 
-#roxo {
-  color: #591B98;
+.disc{
   margin-left: 20px;
   font-weight: bold;
+}
+
+
+#roxo {
+  color: #591B98;
 }
 
 #vermelho{
   color: #E5245E;
-  margin-left: 20px;
-  font-weight: bold;
 }
 
 #laranja{
-  list-style: disc;
   color: #E95E10;
-  margin-left: 20px;
-  font-weight: bold;
 }
 
 #description{
