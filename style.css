@@ -67,26 +67,22 @@ main img{
 
 h4 {
   font-size: 24px;
-
-  padding-inline: 40px;
+  padding-left: 10px;
 }
 
 #azul{
-  list-style: disc;
   color: #0C51A7;
   margin-left: 20px;
   font-weight: bold;
 }
 
 #roxo {
-  list-style: disc;
   color: #591B98;
   margin-left: 20px;
   font-weight: bold;
 }
 
 #vermelho{
-  list-style: disc;
   color: #E5245E;
   margin-left: 20px;
   font-weight: bold;
@@ -111,4 +107,8 @@ footer{
 footer img{
   vertical-align: middle;
   width: 14px;
+}
+
+ul li::marker{
+  color: #333333;
 }
